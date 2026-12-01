@@ -75,6 +75,7 @@ public partial class PetsContext : DbContext
             entity.Property(e => e.FajtaId).HasColumnType("int(11)");
             entity.Property(e => e.GazdaId).HasColumnType("int(11)");
             entity.Property(e => e.Nev).HasMaxLength(32);
+            entity.Property(e => e.Rogzitve).HasColumnType("date");
 
             entity.HasOne(d => d.Fajta).WithMany(p => p.Kutyas)
                 .HasForeignKey(d => d.FajtaId)

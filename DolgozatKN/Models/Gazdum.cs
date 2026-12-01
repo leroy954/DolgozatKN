@@ -11,5 +11,6 @@ public partial class Gazdum
 
     public string Tel { get; set; } = null!;
 
+    [System.Text.Json.Serialization.JsonIgnore]
     public virtual ICollection<Kutya>? Kutyas { get; set; } = new List<Kutya>();
 }

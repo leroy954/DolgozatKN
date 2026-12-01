@@ -21,5 +21,6 @@ public partial class Fajtum
 
     public int EletFelso { get; set; }
 
+    [System.Text.Json.Serialization.JsonIgnore]
     public virtual ICollection<Kutya>? Kutyas { get; set; } = new List<Kutya>();
 }

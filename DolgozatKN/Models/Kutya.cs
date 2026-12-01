@@ -15,7 +15,7 @@ public partial class Kutya
 
     public int Eletkor { get; set; }
 
-    public DateOnly Rogzitve { get; set; }
+    public DateTime Rogzitve { get; set; }
 
     public virtual Fajtum? Fajta { get; set; } = null!;
 
