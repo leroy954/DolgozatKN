@@ -1,0 +1,6 @@
+@DolgozatKN_HostAddress = http://localhost:5027
+
+GET {{DolgozatKN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
